@@ -1,8 +1,12 @@
-##Silverspoon Camel Routes Visualization project PB138
+##Silverspoon Camel Routes Visualization 
 
+##project PB138
+----------------------------------------------
 ###Members (developers)
 * Jaroslav Fedor
 * Michal Hlinka
-* Tomas Pecuch (coach)
+* Tomas Pecuch (leader)
 * Milan Strnad
+* Filip Nguyen
+
 
