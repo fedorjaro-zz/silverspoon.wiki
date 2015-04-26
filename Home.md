@@ -7,6 +7,6 @@
 * Michal Hlinka
 * Tomas Pecuch (leader)
 * Milan Strnad
-* Filip Nguyen
+* Filip Nguyen (coach)
 
 
