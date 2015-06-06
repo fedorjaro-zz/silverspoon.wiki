@@ -1,1 +1,1 @@
-.
+### Vývojová stránka projektu Silverspoon:
