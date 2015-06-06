@@ -6,7 +6,7 @@
 * Jaroslav Fedor
 * Michal Hlinka
 * [Tomas Pecuch (leader)] (https://github.com/fedorjaro/silverspoon/wiki/Tomáš-Pecuch)
-* Milan Strnad
+* [Milan Strnad] (https://github.com/fedorjaro/silverspoon/wiki/Milan-Strnad)
 * Filip Nguyen (coach)
 
 [TODO list](https://github.com/fedorjaro/silverspoon/wiki/TODO-list)
