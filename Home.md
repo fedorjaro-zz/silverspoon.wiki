@@ -5,9 +5,8 @@
 ###Members (developers)
 * Jaroslav Fedor
 * Michal Hlinka
-* Tomas Pecuch (leader)
+* [Tomas Pecuch (leader)] (https://github.com/fedorjaro/silverspoon/wiki/Tomáš-Pecuch)
 * Milan Strnad
 * Filip Nguyen (coach)
 
 [TODO list](https://github.com/fedorjaro/silverspoon/wiki/TODO-list)
-
