@@ -1,4 +1,3 @@
-
 Pri vývoji projektu som sa podieľal na:
 
 ### XML Schema
@@ -7,4 +6,13 @@ Kontroluje formát vstupného XML textu. Táto schéma sa zameriava na formát, 
 
 ### ListMaker class
 
-ListMaker prevezme naparsovaný a validovaný dokument. 
+Konštruktor ListMakeru prevezme 2 argumenty: 
+ - naparsovaný a validovaný dokument
+ - identifikátor dosky
+
+Z dokumentu sa vyselektujú potrebné informácie, ktoré sa uložia do LinkedListu v tomto poradí:
+ 1. prvok - identifikátor dosky
+ 2. prvok - identifikátor portu
+ Zvyšné prvky - Camel route uzly
+
+Prostredníctvom metódy getList majú zvyšné triedy možnosť prevziať si vytvorený LinkedList pomocou ktorého SVGbuilder vykreslí Camel route konfiguráciu.
