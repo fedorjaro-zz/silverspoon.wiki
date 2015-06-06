@@ -1,10 +1,10 @@
 ### Vývojová stránka projektu Silverspoon:
 
-## Vykresľovanie SVG
+### Vykresľovanie SVG
 Vykresľovanie všetkých 3 dosiek (okrem uzlov camel route a čiar).
 Vykresľovanie šipiek k čiarám.
 
-## Dokumentácia SVG
+### Dokumentácia SVG
 Dokumentácia tried IconPanel a SvgBuilder.
 
 ## Testovanie SVG
