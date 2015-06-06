@@ -1,4 +1,4 @@
-Pri vývoji projektu som sa podieľal na:
+##Pri vývoji projektu som sa podieľal na:
 
 ### XML Schema
 
