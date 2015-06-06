@@ -3,7 +3,7 @@
 ##project PB138
 ----------------------------------------------
 ###Members (developers)
-* Jaroslav Fedor
+* [Jaroslav Fedor] (https://github.com/fedorjaro/silverspoon/wiki/Jaroslav-Fedor)
 * Michal Hlinka
 * [Tomas Pecuch (leader)] (https://github.com/fedorjaro/silverspoon/wiki/Tomáš-Pecuch)
 * [Milan Strnad] (https://github.com/fedorjaro/silverspoon/wiki/Milan-Strnad)
