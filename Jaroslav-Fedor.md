@@ -7,3 +7,5 @@ Vyhľadávanie a oboznamovanie sa so základnými princípami fungovania SVG ako
 ### Vykresľovanie SVG
 
 Vykresľovanie čiar a uzlov Camel route, umiestňovanie jednotlivých uzlov na dosku.
+
+[Záverečná práca](https://github.com/fedorjaro/silverspoon/blob/master/JaroFedorZaverecnaPraca.xml)
