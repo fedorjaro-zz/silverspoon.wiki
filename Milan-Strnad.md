@@ -13,4 +13,5 @@ Testovanie vykresľovania SVG na rôznych vstupoch.
 ### Testovanie aplikácie
 Finálne testovanie celej aplikácie.
 
+[Záverečná správa](https://github.com/fedorjaro/silverspoon/blob/master/MilanStrnadZaverecnaSprava.xml)
 
