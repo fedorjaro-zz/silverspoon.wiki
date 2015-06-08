@@ -16,3 +16,5 @@ Z dokumentu sa vyselektujú potrebné informácie, ktoré sa uložia do LinkedLi
  Zvyšné prvky - Camel route uzly
 
 Prostredníctvom metódy getList majú zvyšné triedy možnosť prevziať si vytvorený LinkedList pomocou ktorého SVGbuilder vykreslí Camel route konfiguráciu.
+
+[Záverečná práca](https://github.com/fedorjaro/silverspoon/blob/master/TomasPecuchZaverecnaPraca.xml)
