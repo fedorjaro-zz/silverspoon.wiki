@@ -15,3 +15,5 @@ Jednoduchá validácia súboru config.xml.
 ### GUI projektu Silverspoon
 
 Celková tvorba GUI, komunikácia medzi jej jednotlivými komponentami.
+
+[Záverečná práca](https://github.com/fedorjaro/silverspoon/blob/master/MichalHlinkaZaverecnaPraca.xml)
